@@ -10,8 +10,8 @@ Programmer's Guide)[http://oss.sgi.com/projects/pcp/doc/pcp-programmers-guide.pd
 PCP includes support for writing PMDAs in C, Perl and Python.  PMDA++ is a header-only library that allows developers to write PMDAs in C++.  It is just a light C++ wrapper around PCP's C APIs.
 
 ### Writing a basic PMDA with PMDA++
-Note, this section assumes that you are already familiar with basic PMDA concepts. If you have not already done so, you should read the (Performance Co-Pilot
-Programmer's Guide)[http://oss.sgi.com/projects/pcp/doc/pcp-programmers-guide.pdf].
+Note, this section assumes that you are already familiar with basic PMDA concepts. If you have not already done so, you should read the [Performance Co-Pilot
+Programmer's Guide](http://oss.sgi.com/projects/pcp/doc/pcp-programmers-guide.pdf).
 
 TO write a basic PMDA using PMDA++:
 
