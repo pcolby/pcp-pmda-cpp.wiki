@@ -1,5 +1,3 @@
-Welcome to the pcp-pmda-cpp wiki!
-
 ### What is a PMDA?
 [Performance Co-Pilot (PCP)](http://oss.sgi.com/projects/pcp/) is an open source infrastructure for monitoring, visualizing, recording, responding to, and controlling the status, activity, and performance of networks, computers, applications, and servers.
 
