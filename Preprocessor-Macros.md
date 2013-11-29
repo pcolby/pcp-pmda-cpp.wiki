@@ -19,7 +19,17 @@ class MyPMDA : public my_custom_namespace::pcp::pmda {
 
 }
 ```
-
 #### PCP_CPP_NO_BOOST
+By default, PMDA++ will use [Boost](http://www.boost.org/) libraries for some additional functionality / feature enhancements.  However, you _may_ define `PCP_CPP_NO_BOOST` to exclude these if you do not want any Boost dependencies.
+
+With Boost support enabled (the default), the Boost [Program Options](http://www.boost.org/doc/libs/release/libs/program_options/) library is used to provide significantly more flexible command line parsing - both for internal options, and custom options that may be added by overriding the relevant virtual functions.  Without Boost, the built-in command line parsing is reduced to being little more than that which it built in to the official PCP PMDA library.
+
+Of course, you're always free to override `pcp::pmda::parse_command_line` to implement any parsing conventions you wish regardless of whether or not you're using Boost.
+
 #### PCP_CPP_NO_METRIC_RANGE_CHECKS
+By default, the PMDA++ library will validate metric and instance IDs before calling the virtual fetch functions. This allows you, the developer, to get on with the work of exposing metrics, without having to continually reinvent the is-this-ID-valid checks in your code.
+
+However, there is (at least in theory) a very small performance cost associated with this check (it really is very small). So you _may_, if desired, define the `PCP_CPP_NO_METRIC_RANGE_CHECKS` macro to have the library not perform such checks. Note, if you do this, PCP requires you to perform the relevant validity / range checks yourself. But if you choose you're metric cluster, metric item, and instance IDs carefully, then you may be able to implement custom ID checking that is ever so slightly more CPU efficient.
+
 #### PCP_CPP_PMDA_INTERFACE_VERSION
+The `PCP_CPP_PMDA_INTERFACE_VERSION` macro defines the PMDA interface version to use. If not set, PMDA++ will default the latest version supported by the currently installed PCP PMDA library. You _may_ want to set this macro to support versions of PCP PMCD earlier than your PCP PMDA library.
