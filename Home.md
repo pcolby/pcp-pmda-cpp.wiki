@@ -74,7 +74,13 @@ int main(int argc, char *argv[])
 }
 ```
 
-And that's it! There's a lot of other virtual functions that may be overridden to customize / extend the PMDA's behaviour. See the [Reference](#reference) section below.
+And that's it! There's a lot of other virtual functions that may be overridden to customize / extend the PMDA's behaviour.
+
+See the [Reference](Home#reference) section below.
+
+See the [Reference](./#reference) section below.
+
+See the [Reference](./Home#reference) section below.
 
 For complete examples, take a look at [trivial.cpp](blob/master/example/trivial/trivial.cpp) and [simple.cpp](blob/master/example/simple/simple.cpp).
 
