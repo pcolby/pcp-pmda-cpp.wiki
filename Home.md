@@ -62,7 +62,7 @@ public:
 5. Add either a DSO or daemon entry-point function, or both.
 ```c++
 // DSO entry point.
-extern "C" void trivial_init(pmdaInterface *interface)
+extern "C" void basic_init(pmdaInterface *interface)
 {
     pcp::pmda::init_dso<basic_pmda>(interface);
 }
