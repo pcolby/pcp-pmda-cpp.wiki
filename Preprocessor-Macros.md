@@ -1,4 +1,4 @@
-The PMDA++ library supports a number of preprocessor macros that may be defined to alter the library's behaviour.
+The PMDA++ library supports a number of preprocessor macros that can be used to alter the library's behaviour.
 
 #### PCP_CPP_DEBUG_COMMAND_LINE_OPTIONS
 
