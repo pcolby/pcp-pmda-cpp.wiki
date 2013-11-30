@@ -20,7 +20,7 @@ class MyPMDA : public my_custom_namespace::pcp::pmda {
 #### PCP_CPP_NO_BOOST
 By default, PMDA++ will use [Boost](http://www.boost.org/) libraries for some additional functionality / feature enhancements.  However, you _may_ define `PCP_CPP_NO_BOOST` to exclude these if you do not want any Boost dependencies.
 
-With Boost support enabled (the default), the Boost [Program Options](http://www.boost.org/doc/libs/release/libs/program_options/) library is used to provide significantly more flexible command line parsing - both for internal options, and custom options that may be added by overriding the relevant virtual functions.  Without Boost, the built-in command line parsing is reduced to being little more than that which it built in to the official PCP PMDA library.
+With Boost support enabled (the default), the Boost [Program Options](http://www.boost.org/doc/libs/release/libs/program_options/) library is used to provide significantly more flexible command line parsing - both for internal options, and custom options that may be added by overriding the relevant virtual functions.  Without Boost, the built-in command line parsing is reduced to being little more than that which is built in to the official PCP PMDA library (`libpcp_pmda`).
 
 Of course, you're always free to override `pcp::pmda::parse_command_line` to implement any parsing conventions you wish regardless of whether or not you're using Boost.
 
