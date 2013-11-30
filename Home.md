@@ -6,7 +6,7 @@ PCP makes use of add-ons called Performance Metrics Domain Agents (PMDAs) to fet
 For more information, see the [Performance Co-Pilot
 Programmer's Guide](http://oss.sgi.com/projects/pcp/doc/pcp-programmers-guide.pdf).
 
-### What is a PMDA++
+### What is PMDA++
 PCP includes support for writing PMDAs in C, Perl and Python.  PMDA++ is a header-only library that allows developers to write PMDAs in C++.  It is just a light C++ wrapper around PCP's C APIs.
 
 ### Writing a basic PMDA with PMDA++
