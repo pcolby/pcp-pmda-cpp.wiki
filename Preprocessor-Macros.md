@@ -6,7 +6,7 @@ If the `PCP_CPP_DEBUG_COMMAND_LINE_OPTIONS` macro is defined, the library will l
 
 #### PCP_CPP_NAMESPACE
 
-By default, all PMDA++ classes are contained within the `pcp` namespace, for example the `pcp::pmda` class. The `PCP_CPP_NAMESPACE` macro may optionally be set to the name of an additional namespace to wrap all PMDA++ classes.
+By default, all PMDA++ classes are contained within the `pcp` namespace, for example the `pcp::pmda` class. The `PCP_CPP_NAMESPACE` macro may optionally be set to the name of an additional namespace to wrap all PMDA++ classes to avoid any potential namespace clash issues.
 
 For example:
 ```c++
