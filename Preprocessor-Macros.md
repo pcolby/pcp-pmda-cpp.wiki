@@ -2,7 +2,7 @@ The PMDA++ library supports a number of preprocessor macros that can be used to 
 
 #### PCP_CPP_DEBUG_COMMAND_LINE_OPTIONS
 
-If the PCP_CPP_DEBUG_COMMAND_LINE_OPTIONS macro is defined, the library will log the state of parsed command line options. As the name implies, this is for debugging only, but can be very helpful when overriding `pcp::pmda::parse_command_line`.
+If the `PCP_CPP_DEBUG_COMMAND_LINE_OPTIONS` macro is defined, the library will log the state of parsed command line options. As the name implies, this is for debugging only, but can be very helpful when overriding `pcp::pmda::parse_command_line`.
 
 #### PCP_CPP_NAMESPACE
 
