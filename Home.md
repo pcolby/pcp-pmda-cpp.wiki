@@ -60,7 +60,7 @@ public:
         return pcp::atom(metric.type, time(NULL));
     }
 ```
-5. Add either a DSO or daemon entry-point function, or both.
+5. Add either a DSO or daemon entry-point function, or both:
 ```c++
 // DSO entry point.
 extern "C" void basic_init(pmdaInterface *interface)
