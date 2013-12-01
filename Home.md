@@ -13,7 +13,7 @@ PCP includes support for writing PMDAs in C, Perl and Python.  PMDA++ is a heade
 Note, this section assumes that you are already familiar with basic PMDA concepts. If you have not already done so, you should read the [Performance Co-Pilot
 Programmer's Guide](http://oss.sgi.com/projects/pcp/doc/pcp-programmers-guide.pdf).
 
-TO write a basic PMDA using PMDA++:
+To write a basic PMDA using PMDA++:
 
 1. Create a new class derived from `pcp::pmda`.
 ```c++
