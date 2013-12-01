@@ -48,7 +48,7 @@ public:
     {
         // A single "basic.time" metric, with cluster ID 123 and item ID 456.
         return pcp::metrics_description()(123)
-            (456, "time",pcp::type<uint32_t>(), PM_SEM_COUNTER,
+            (456, "time", pcp::type<uint32_t>(), PM_SEM_COUNTER,
              pcp::units(0,1,0, 0,PM_TIME_SEC,0));
     }
 ```
@@ -77,7 +77,7 @@ int main(int argc, char *argv[])
 
 And that's it! There's a lot of other virtual functions that may be overridden to customize / extend the PMDA's behaviour. See the [Reference](wiki#reference) section below.
 
-For complete examples, take a look at [trivial.cpp](blob/master/example/trivial/trivial.cpp) and [simple.cpp](blob/master/example/simple/simple.cpp).
+For complete, albeit contrived, examples take a look at [trivial.cpp](blob/master/example/trivial/trivial.cpp) and [simple.cpp](blob/master/example/simple/simple.cpp).
 
 ### Reference
 _Coming soon..._
