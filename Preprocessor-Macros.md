@@ -30,4 +30,6 @@ By default, the PMDA++ library will validate metric and instance IDs before call
 However, there is (at least in theory) a very small performance cost associated with this check (it really is very small). So you _may_, if desired, define the `PCP_CPP_NO_ID_VALIDITY_CHECKS` macro to have the library not perform such checks. Note, if you do this, the PCP framework still requires you to perform the relevant validity / range checks, but if you choose your metric cluster, metric item, and instance IDs carefully, then you may be able to implement custom ID checking that is slightly more CPU efficient than the generic checks built into PMDA++.
 
 #### PCP_CPP_PMDA_INTERFACE_VERSION
-The `PCP_CPP_PMDA_INTERFACE_VERSION` macro defines the PMDA interface version to use. If not set, PMDA++ will default the latest version supported by the currently installed PCP PMDA library (as defined by PCP's `PMDA_INTERFACE_LATEST` macro). You _may_ want to set this macro to an explicit interface version number, such as 4, to support earlier versions of PCP.
+The `PCP_CPP_PMDA_INTERFACE_VERSION` macro defines the PMDA interface version to use. If not set externally, PMDA++ will default it internally the latest version supported by the currently installed PCP PMDA library (ie PCP's `PMDA_INTERFACE_LATEST` macro).
+
+You may choose to set this macro to an explicit interface version number, such as `4`, to support older versions of PCP than your currently installed PCP headers.
