@@ -12,7 +12,7 @@ For example:
 ```c++
 #define PCP_CPP_NAMESPACE my_custom_namespace
 #include <pcp-cpp/pmda.hpp>
-class MyPMDA : public my_custom_namespace::pcp::pmda {
+class my_pmda : public my_custom_namespace::pcp::pmda {
 
 }
 ```
