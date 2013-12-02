@@ -30,7 +30,7 @@ However, there is (at least in theory) a very small performance cost associated 
 
 **Note:** Setting the `PCP_CPP_NO_ID_VALIDITY_CHECKS` macro also means that the `pmda::metric_id::type` member will always be set to `PM_TYPE_UNKNOWN` in calls to `pmda::fetch_value`. This is because the metric type lookup, which is provided as a convenience only, is performed as part of the ID validation check. Indeed, the same CPU work must be performed for both, so there's no point enabling / disabling one without the other. This means that if you do perform your own explicit validation checks, then you also need to determine for yourself which metrics use which PM data types (as is the case with traditional `C` PMDAs).
 
-In short, use PMDA++'s built-in validity checks - they save you a lot of work :)
+In short, use PMDA++'s built-in validity checks - they save you a lot of manual effort :)
 
 #### PCP_CPP_PMDA_INTERFACE_VERSION
 The `PCP_CPP_PMDA_INTERFACE_VERSION` macro defines the PMDA interface version to use. If not set externally, PMDA++ will default it internally the latest version supported by the currently installed PCP PMDA library (ie PCP's `PMDA_INTERFACE_LATEST` macro).
