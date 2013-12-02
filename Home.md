@@ -54,7 +54,7 @@ public:
 ```
 4. Implement the pure-virtual `fetch_value` function to fetch actual metric value(s):
 ```c++
-    virtual pmAtomValue fetch_value(const pcp::pmda::metric_id &metric) const
+    virtual fetch_value_result fetch_value(const pcp::pmda::metric_id &metric) const
     {
         // Return the current time.
         return pcp::atom(metric.type, time(NULL));
