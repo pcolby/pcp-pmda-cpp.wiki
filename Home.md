@@ -80,6 +80,7 @@ And that's it! There's a lot of other virtual functions that may be overridden t
 For complete, albeit contrived, examples take a look at [trivial.cpp](blob/master/example/trivial/trivial.cpp) and [simple.cpp](blob/master/example/simple/simple.cpp).
 
 ### Reference
-_Coming soon..._
+_Coming soon..._  Does anyone have suggestions for how to structure this list?
 * [[Command Line Options]]
 * [[Preprocessor Macros]]
+* [[Callback Handlers]]
