@@ -81,4 +81,5 @@ For complete, albeit contrived, examples take a look at [trivial.cpp](blob/maste
 
 ### Reference
 _Coming soon..._
+* [[Command Line Options]]
 * [[Preprocessor Macros]]
