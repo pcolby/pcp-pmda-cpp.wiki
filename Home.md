@@ -44,7 +44,7 @@ public:
 ```
 3. Implement the pure-virtual `get_supported_metrics` function to declare the metrics this PMDA makes available:
 ```c++
-    virtual pcp::metrics_description get_supported_metrics() const
+    virtual pcp::metrics_description get_supported_metrics()
     {
         // A single "basic.time" metric, with cluster ID 123 and item ID 456.
         return pcp::metrics_description()(123)
@@ -54,7 +54,7 @@ public:
 ```
 4. Implement the pure-virtual `fetch_value` function to fetch actual metric value(s):
 ```c++
-    virtual fetch_value_result fetch_value(const pcp::pmda::metric_id &metric) const
+    virtual fetch_value_result fetch_value(const pcp::pmda::metric_id &metric)
     {
         // Return the current time.
         return pcp::atom(metric.type, time(NULL));
