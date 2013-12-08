@@ -10,9 +10,9 @@ The benchmarking was performed by a basic [benchmark.sh](../blob/master/test/ben
 2. Use `pmval` to fetch the PMDA's user or system time over a specified period (such as 10 seconds).
 3. Stop the `pmie` instance.
 
-The above process is executed multiple times for both the C and C++ versions of the PMDA being tested to compare the overhead of the C++ wrapper over the underlying C API.
+The above process is executed for both the C and C++ versions of the PMDA being tested to compare the overhead of the C++ wrapper over the underlying C API.
 
 Note, depending on your version of PCP, and its access controls, you _may_ need to run the benchmark script as root, or some other user with permission to monitor the PMDA-under-test via the `proc` PMDA.
 
 ### Results
-_Coming soon..._
+#### trivial.time
