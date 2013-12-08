@@ -15,9 +15,12 @@ The above process is executed for both the C and C++ versions of the PMDA being 
 Note, depending on your version of PCP, and its access controls, you _may_ need to run the benchmark script as root, or some other user with permission to monitor the PMDA-under-test via the `proc` PMDA.
 
 ### Results
-![trivial time](https://f.cloud.github.com/assets/5195222/1700165/55522efc-5ff7-11e3-87a1-936f70ec07ae.png)
+
+The following charts show the system and user time consumed by both the C and C++ (PMDA++) versions of the relevant metric, using sample intervals from 10 seconds down to 0.5 milliseconds.
+
 ![simple now](https://f.cloud.github.com/assets/5195222/1700166/55c50f6c-5ff7-11e3-82ae-85c77df8cfad.png)
 ![simple numfetch](https://f.cloud.github.com/assets/5195222/1700167/56531708-5ff7-11e3-8baf-80d1f3c72234.png)
+![trivial time](https://f.cloud.github.com/assets/5195222/1700165/55522efc-5ff7-11e3-87a1-936f70ec07ae.png)
 
 These graphs show that the performance overhead (if any) of using PMDA++ over the standard PCP API is less than the variations caused by other services running on the test machine.  If someone has access to a really consistent, idle, spare machine and would like to do some longer running tests (these were 60 second runs), then that would be great.
 
