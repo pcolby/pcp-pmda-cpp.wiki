@@ -4,5 +4,12 @@ The benchmarks on this page are not intended to be definitive.  They are intende
 
 ### Methodology
 
+The benchmarking was performed by a basic [benchmark.sh](../blob/master/test/benchmark.sh) script, which works as follows:
+1. Start a `pmie` instance to sample a specified metric (such as `trivial.time`) from the PMDA-under-test at the specified rate (such as once per millisecond, or 1KHz).
+2. Use `pmval` to fetch the PMDA's user or system time over a specified period (such as 10 seconds).
+3. Stop the `pmie` instance.
+
+The above process is executed for both the C and C++ versions of the PMDA being tested to compare the overhead of the C++ wrapper over the underlying C API.
+
 ### Results
 _Coming soon..._
