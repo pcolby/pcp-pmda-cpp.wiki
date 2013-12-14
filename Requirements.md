@@ -1,19 +1,11 @@
-_Coming soon..._
-
-## Runtime
 ### PCP
+Applications built using PMDA++ typically require two PCP libraries - `libpcp` and `libpcp_pmda`.  Any recent version of those libraries should work, however PMDA++ is only routinely tested against PCP 3.5, 3.6 and 3.8, with 3.8 being the most frequently tested.
 
-PMDA++ should work with any recent version of PCP.  However, it is routinely tested with PCP 3.6, and most frequently tested with PCP 3.8.
-
-Tips for installing PCP:
-* Debian: `sudo apt-get install libpcp3 libpcp-pmda3`
-* Red Hat: `sudo yum install libpcp`
+* Debian: `sudo apt-get install libpcp3 libpcp-pmda3 [libpcp3-devel libpcp-pmda3-devel]`
+* Red Hat: `sudo yum install libpcp [libpcp-devel]`
 
 ### Boost (_Optional_)
+PMDA++ may optionally used Boost libraries for enhanced functionality, such as advanced command line interfaces.  If using Boost, any version from 1.32 onwards should work fine.
 
-## Compile Time
-### PCP
-* Debian: `sudo apt-get install libpcp3-dev libpcp-pmda3-dev`
-* Red Hat: `sudo yum install libpcp-devel`
-
-### Boost (Optional)
+* Debian: `sudo apt-get install libboost-program-options [libboost-program-options-dev]`
+* Red Hat: `sudo yum install boost-program-options [boost-devel]`
