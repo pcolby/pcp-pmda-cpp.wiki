@@ -5,7 +5,7 @@ Applications built using PMDA++ typically require two PCP libraries - `libpcp` a
 * Red Hat: `sudo yum install libpcp [libpcp-devel]`
 
 ### Boost (_Optional_)
-PMDA++ may optionally used Boost libraries for enhanced functionality, such as advanced command line interfaces.  If using Boost, any version from 1.32 onwards should work fine.
+PMDA++ may optionally use Boost libraries for enhanced functionality, such as advanced command line interfaces.  If using Boost, any version from 1.32 onwards should work fine.
 
 * Debian: `sudo apt-get install libboost-program-options [libboost-program-options-dev]`
 * Red Hat: `sudo yum install boost-program-options [boost-devel]`
