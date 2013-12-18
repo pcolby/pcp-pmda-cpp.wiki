@@ -6,11 +6,11 @@ The benchmarks on this page are not intended to be definitive.  They are intende
 
 Benchmarking was performed using a basic custom [benchmark.sh](../blob/master/test/benchmark.sh) script, which works as follows:
 
-1. Start a `pmie` instance to sample a specified metric (such as `trivial.time`) from the PMDA-under-test, at a specified rate (such as once per millisecond, or 1KHz).
+1. Start a `pmie` instance to sample a specified metric (such as `trivial.time`) from the PMDA-under-test, at a specified rate (such as once per millisecond, or 1kHz).
 2. Use `pmval` to fetch the PMDA's user or system time over a specified period (such as 10 seconds).
 3. Stop the `pmie` instance.
 
-The above process is executed for both the C and C++ versions of the PMDA being tested to compare the overhead of the C++ wrapper over the underlying C API.
+The above process was executed for both the C and C++ versions of the PMDA being tested to compare the overhead of the C++ implementation over the C implementation.
 
 Note, depending on your version of PCP, and its access controls, you _may_ need to run the benchmark script as root, or some other user with permission to monitor the PMDA-under-test via the `proc` PMDA.
 
@@ -30,8 +30,8 @@ Other notes:
 * PCP really is quite lean.
 
 #### Chart Data
+The actual user and system time reported by the above tests is shown here, as we used with [Google Charts](https://developers.google.com/chart/) to create the above diagrams.
 
-        // Create and populate the data table.
         var simpleNowData = google.visualization.arrayToDataTable([
           [ 'x', 'sys C', 'usr C', 'sys C++', 'usr C++'],
           [ 10,     0.00000, 0.00000, 0.00000, 0.00000 ],
@@ -42,7 +42,6 @@ Other notes:
           [ 0.0005, 0.17016, 0.03800, 0.16849, 0.02817 ]
         ]);
 
-        // Create and populate the data table.
         var simpleNumfetchData = google.visualization.arrayToDataTable([
           [ 'x', 'sys C', 'usr C', 'sys C++', 'usr C++'],
           [ 10,     0.00000, 0.00000, 0.00000, 0.00000 ],
