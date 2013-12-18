@@ -25,9 +25,8 @@ The following charts show the system and user time consumed by both the C and C+
 These graphs show that the performance overhead (if any) of using PMDA++ over the standard PCP API is less than the variations caused by other services running on the test machine.  If someone has access to a really consistent, idle, spare machine and would like to do some longer running tests (these were 60 second runs), then that would be great.
 
 Other notes:
-* sampling metrics at once every half a millisecond (0.0005 seconds) only just got the system time up to ~0.16%. At this rate, `pmcd` was consuming roughly 50% of one core.
-* when sampling faster than once per 0.0005 resulted in `pmie` reporting issues with clock skew.
-* PCP really is quite lean.
+* sampling metrics at once every half a millisecond (0.0005 seconds) only just got the system time up to ~0.16%. At this rate, PCP's `pmcd` process was consuming roughly 50% of one core, making the PMDA's CPU usage negligible.
+* when sampling faster than once per half millisecond, `pmie` began reporting issues with clock skew.
 
 #### Chart Data
 The actual user and system time reported by the above tests is shown here, as we used with [Google Charts](https://developers.google.com/chart/) to create the above diagrams.
