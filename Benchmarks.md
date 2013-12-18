@@ -4,7 +4,7 @@ The benchmarks on this page are not intended to be definitive.  They are intende
 
 ### Methodology
 
-Benchmarking was performed by a basic [benchmark.sh](../blob/master/test/benchmark.sh) script, which works as follows:
+Benchmarking was performed using a basic custom [benchmark.sh](../blob/master/test/benchmark.sh) script, which works as follows:
 
 1. Start a `pmie` instance to sample a specified metric (such as `trivial.time`) from the PMDA-under-test, at a specified rate (such as once per millisecond, or 1KHz).
 2. Use `pmval` to fetch the PMDA's user or system time over a specified period (such as 10 seconds).
