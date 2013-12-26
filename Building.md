@@ -53,6 +53,6 @@ endif()
 ```
 
 See the any of the following for some additional examples / inspiration:
-* [simple/CMakeLists.txt](blob/master/example/simple/CMakeLists.txt)
-* [simplecpu/CMakeLists.txt](blob/master/example/simplecpu/CMakeLists.txt)
-* [trivial/CMakeLists.txt](blob/master/example/trivial/CMakeLists.txt)
+* [simple/CMakeLists.txt](../blob/master/example/simple/CMakeLists.txt)
+* [simplecpu/CMakeLists.txt](../blob/master/example/simplecpu/CMakeLists.txt)
+* [trivial/CMakeLists.txt](../blob/master/example/trivial/CMakeLists.txt)
