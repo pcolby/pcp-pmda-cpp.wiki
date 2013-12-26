@@ -79,6 +79,8 @@ And that's it! There's a lot of other virtual functions that may be overridden t
 
 For complete, albeit contrived, examples take a look at [trivial.cpp](blob/master/example/trivial/trivial.cpp) and [simple.cpp](blob/master/example/simple/simple.cpp).
 
+For a real-world example, see the [Qpid PMDA](https://github.com/pcolby/pcp-pmda-qpid "pcp-pmda-qpid") project (a work in progress).
+
 ### Reference
 _Coming soon..._  Does anyone have suggestions for how to structure this list?
 * [[Command Line Options]]
