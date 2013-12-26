@@ -23,15 +23,14 @@ project(mypmda)
 include_directories ("${PROJECT_SOURCE_DIR}/../../include")
 
 add_executable("pmda${PROJECT_NAME}" "${PROJECT_NAME}.cpp")
-add_executable("pmda${PROJECT_NAME}-noboost" "${PROJECT_NAME}.cpp")
 
 target_link_libraries("pmda${PROJECT_NAME}" pcp pcp_pmda boost_program_options)
-target_link_libraries("pmda${PROJECT_NAME}-noboost" pcp pcp_pmda)
 
-set_property(
-   TARGET "pmda${PROJECT_NAME}-noboost"
-   PROPERTY COMPILE_DEFINITIONS PCP_CPP_NO_BOOST
-)
+# If you don't want Boost dependencies:
+#set_property(
+#   TARGET "pmda${PROJECT_NAME}-noboost"
+#   PROPERTY COMPILE_DEFINITIONS PCP_CPP_NO_BOOST
+#)
 ```
 
 I'd also recommend enabling compiler warnings, such as:
