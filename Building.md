@@ -53,4 +53,6 @@ endif()
 ```
 
 See the any of the following for some additional examples / inspiration:
-*  [../../blah]
+* [simple/CMakeList.txt](blob/master/example/simple/CMakeList.txt)
+* [simplecpu/CMakeList.txt](blob/master/example/simplecpu/CMakeList.txt)
+* [trivial/CMakeList.txt](blob/master/example/trivial/CMakeList.txt)
