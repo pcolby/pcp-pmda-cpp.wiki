@@ -24,7 +24,7 @@ class basic_pmda : public pcp::pmda {
 
 }
 ```
-2. Implement the pure-virtual `get_pmda_name` and `default_pmda_domain_number` functions:
+2. Implement the pure-virtual `get_pmda_name` and `get_default_pmda_domain_number` functions:
 ```c++
 #include <pcp-cpp/pmda.hpp>
 
@@ -36,7 +36,7 @@ public:
         return "basic";
     }
 
-    virtual int default_pmda_domain_number() const
+    virtual int get_default_pmda_domain_number() const
     {
         return 456;
     }
