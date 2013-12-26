@@ -28,7 +28,7 @@ target_link_libraries("pmda${PROJECT_NAME}" pcp pcp_pmda boost_program_options)
 
 # If you don't want Boost dependencies:
 #set_property(
-#   TARGET "pmda${PROJECT_NAME}-noboost"
+#   TARGET "pmda${PROJECT_NAME}"
 #   PROPERTY COMPILE_DEFINITIONS PCP_CPP_NO_BOOST
 #)
 ```
