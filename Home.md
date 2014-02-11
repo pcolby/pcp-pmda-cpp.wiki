@@ -17,63 +17,65 @@ Programmer's Guide](http://oss.sgi.com/projects/pcp/doc/pcp-programmers-guide.pd
 To write a basic PMDA using PMDA++:
 
 1. Create a new class derived from `pcp::pmda`.
-```c++
-#include <pcp-cpp/pmda.hpp>
-
-class basic_pmda : public pcp::pmda {
-
-}
-```
+  ```c++
+  #include <pcp-cpp/pmda.hpp>
+  
+  class basic_pmda : public pcp::pmda {
+  
+  }
+  ```
 2. Implement the pure-virtual `get_pmda_name` and `get_default_pmda_domain_number` functions:
-```c++
-#include <pcp-cpp/pmda.hpp>
+  ```c++
+  #include <pcp-cpp/pmda.hpp>
+  
+  class basic_pmda : public pcp::pmda {
+  public:
+  
+      virtual std::string get_pmda_name() const
+      {
+          return "basic";
+      }
 
-class basic_pmda : public pcp::pmda {
-public:
-
-    virtual std::string get_pmda_name() const
-    {
-        return "basic";
-    }
-
-    virtual int get_default_pmda_domain_number() const
-    {
-        return 456;
-    }
-}
-```
+      virtual int get_default_pmda_domain_number() const
+      {
+          return 456;
+      }
+  }
+  ```
 3. Implement the pure-virtual `get_supported_metrics` function to declare the metrics this PMDA makes available:
-```c++
-    virtual pcp::metrics_description get_supported_metrics()
-    {
-        // A single "basic.time" metric, with cluster ID 123 and item ID 456.
-        return pcp::metrics_description()(123)
-            (456, "time", pcp::type<uint32_t>(), PM_SEM_COUNTER,
-             pcp::units(0,1,0, 0,PM_TIME_SEC,0));
-    }
-```
-4. Implement the pure-virtual `fetch_value` function to fetch actual metric value(s):
-```c++
-    virtual fetch_value_result fetch_value(const pcp::pmda::metric_id &metric)
-    {
-        // Return the current time.
-        return pcp::atom(metric.type, time(NULL));
-    }
-```
-5. Add either a DSO or daemon entry-point function, or both:
-```c++
-// DSO entry point.
-extern "C" void basic_init(pmdaInterface *interface)
-{
-    pcp::pmda::init_dso<basic_pmda>(interface);
-}
 
-// Daemon entry point.
-int main(int argc, char *argv[])
-{
-    return pcp::pmda::run_daemon<basic_pmda>(argc, argv);
-}
-```
+  ```c++
+      virtual pcp::metrics_description get_supported_metrics()
+      {
+          // A single "basic.time" metric, with cluster ID 123 and item ID 456.
+          return pcp::metrics_description()(123)
+              (456, "time", pcp::type<uint32_t>(), PM_SEM_COUNTER,
+               pcp::units(0,1,0, 0,PM_TIME_SEC,0));
+      }
+  ```
+4. Implement the pure-virtual `fetch_value` function to fetch actual metric value(s):
+
+  ```c++
+      virtual fetch_value_result fetch_value(const pcp::pmda::metric_id &metric)
+      {
+          // Return the current time.
+          return pcp::atom(metric.type, time(NULL));
+      }
+  ```
+5. Add either a DSO or daemon entry-point function, or both:
+  ```c++
+  // DSO entry point.
+  extern "C" void basic_init(pmdaInterface *interface)
+  {
+      pcp::pmda::init_dso<basic_pmda>(interface);
+  }
+  
+  // Daemon entry point.
+  int main(int argc, char *argv[])
+  {
+      return pcp::pmda::run_daemon<basic_pmda>(argc, argv);
+  }
+  ```
 
 And that's it! There's a lot of other virtual functions that may be overridden to customize / extend the PMDA's behaviour. See the [Reference](wiki#reference) section below.
 
