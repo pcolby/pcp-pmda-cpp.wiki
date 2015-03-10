@@ -1,3 +1,5 @@
+Just some notes on using a fresh Fedora Live instance to test / validate this project's source RPM(s).
+
 ```sh
 sudo yum install fedora-review nano
 sudo usermod -a -G mock liveuser
