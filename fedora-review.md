@@ -7,3 +7,5 @@ sudo gpasswd -r mock
 newgrp mock
 fedora-review -b 1199693
 ```
+
+See also [1199693](https://bugzilla.redhat.com/show_bug.cgi?id=1199693).
