@@ -2,7 +2,7 @@ Just some notes on using a fresh Fedora Live instance to test / validate this pr
 
 ```sh
 sudo yum install fedora-review nano
-sudo usermod -a -G mock liveuser
+sudo usermod -a -G mock liveuser # replace liveuser with your user
 sudo gpasswd -r mock
 newgrp mock
 fedora-review -b 1199693
