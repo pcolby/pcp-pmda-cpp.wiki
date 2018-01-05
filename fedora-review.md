@@ -11,3 +11,4 @@ fedora-review -b 1199693
 See also:
 * RedHat Bugzilla [1199693](https://bugzilla.redhat.com/show_bug.cgi?id=1199693)
 * Pragure [3658](https://pagure.io/releng/fedora-scm-requests/issue/3658)
+* https://src.fedoraproject.org/rpms/pcp-pmda-cpp
