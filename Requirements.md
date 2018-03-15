@@ -1,5 +1,6 @@
 ### PCP
-Applications built using PMDA++ typically require two PCP libraries - `libpcp` and `libpcp_pmda`.  Any recent version of those libraries should work, however PMDA++ is only routinely tested against PCP 3.5, 3.6 and 3.8, with 3.8 being the most frequently tested.
+Applications built using PMDA++ typically require two PCP libraries - `libpcp` and `libpcp_pmda`.  Any recent version of those libraries should work, however PMDA++ is only routinely tested against PCP 3.8+
+(check the latest Travis CI [builds](https://travis-ci.org/pcolby/pcp-pmda-cpp) to see exactly which version).
 
 * Debian: `sudo apt-get install libpcp3 libpcp-pmda3 [libpcp3-devel libpcp-pmda3-devel]`
 * Red Hat: `sudo yum install libpcp [libpcp-devel]`
